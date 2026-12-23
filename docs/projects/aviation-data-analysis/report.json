@@ -1,0 +1,84 @@
+{
+  "quarter": {
+    "flights": 1658259,
+    "cancelled": 28511,
+    "diverted": 3696,
+    "completed": 1626052,
+    "cancellation_pct": 1.72,
+    "dep_mean": 11.92,
+    "arr_mean": 5.87
+  },
+  "months": {
+    "Jan": {
+      "flights": 547271,
+      "cancelled": 20389,
+      "diverted": 1512,
+      "completed": 525370,
+      "cancellation_pct": 3.73,
+      "dep_mean": 15.7,
+      "arr_mean": 10.35
+    },
+    "Feb": {
+      "flights": 519221,
+      "cancelled": 3002,
+      "diverted": 950,
+      "completed": 515269,
+      "cancellation_pct": 0.58,
+      "dep_mean": 7.46,
+      "arr_mean": 0.59
+    },
+    "Mar": {
+      "flights": 591767,
+      "cancelled": 5120,
+      "diverted": 1234,
+      "completed": 585413,
+      "cancellation_pct": 0.87,
+      "dep_mean": 12.45,
+      "arr_mean": 6.5
+    }
+  },
+  "carriers": [
+    [
+      "WN",
+      345868
+    ],
+    [
+      "AA",
+      234475
+    ],
+    [
+      "DL",
+      228270
+    ],
+    [
+      "UA",
+      180618
+    ],
+    [
+      "OO",
+      166380
+    ]
+  ],
+  "delay_causes": [
+    [
+      "late_aircraft_delay",
+      9237785.0
+    ],
+    [
+      "carrier_delay",
+      7732364.0
+    ],
+    [
+      "nas_delay",
+      4671342.0
+    ],
+    [
+      "weather_delay",
+      1617667.0
+    ],
+    [
+      "security_delay",
+      54429.0
+    ]
+  ]
+}

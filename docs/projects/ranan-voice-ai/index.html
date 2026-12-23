@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An Arabic clinic receptionist concept demonstrated through appointment availability, booking, and cancellation.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>RANAN · Eyad Al-Owaimer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap"><a class="brand" href="../../index.html">Eyad Al-Owaimer · Portfolio</a><nav aria-label="Project"><a href="https://github.com/clythius7/ranan-voice-ai">GitHub source</a></nav></div></header>
+
+    <main class="wrap inner" id="main">
+      <p class="mono">Voice AI & automation</p>
+      <h1>RANAN</h1>
+      <p class="tag">Reconstructed prototype</p>
+      <p class="intro">An Arabic clinic receptionist concept demonstrated through appointment availability, booking, and cancellation.</p>
+      <p>The recovered presentation describes SIP → Asterisk → Arabic voice agent → n8n → Google Calendar and Sheets. This browser simulation reproduces the scheduling workflow. Live voice, telephony, and external integrations were not exercised.</p>
+      <section class="demo" aria-label="Project demo">
+    <h2>Appointment tools <span lang="ar" dir="rtl">المواعيد</span></h2>
+    <form id="booking">
+      <label>Available times <select id="slot"></select></label>
+      <button>Book appointment</button>
+    </form>
+    <form id="cancel">
+      <label>Booking reference <input id="reference" autocomplete="off" required maxlength="20"></label>
+      <button>Cancel appointment</button>
+    </form>
+    <output class="result" id="result" role="status" dir="auto"></output>
+    </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A patient directory and visit workflow for fictional records, with a local SQLite API.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Hospital Information System · Eyad Al-Owaimer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap"><a class="brand" href="../../index.html">Eyad Al-Owaimer · Portfolio</a><nav aria-label="Project"><a href="https://github.com/clythius7/hospital-information-system">GitHub source</a></nav></div></header>
+
+    <main class="wrap inner" id="main">
+      <p class="mono">Software engineering</p>
+      <h1>Hospital Information System</h1>
+      <p class="tag">Reconstructed prototype</p>
+      <p class="intro">A patient directory and visit workflow for fictional records, with a local SQLite API.</p>
+      <p>The original project used Node.js, Express and SQLite. This reconstruction uses Node.js and in-memory SQLite for the local REST API. The browser demo keeps its own temporary state. Login and clinical use are outside this demo’s scope.</p>
+      <section class="demo" aria-label="Project demo">
+    <h2>Fictional patient directory</h2>
+    <label for="search">Find a patient by ID or name</label>
+    <input id="search" type="search" autocomplete="off">
+    <ul id="records" aria-label="Matching patients"></ul>
+    <h3>Record a demo visit</h3>
+    <form id="visit">
+      <label>Patient <select id="patient" name="patient"></select></label>
+      <label>Visit date <input type="date" name="date" required></label>
+      <label>Visit type <select name="kind"><option>Intake</option><option>Follow-up</option><option>Review</option></select></label>
+      <button>Add visit</button>
+    </form>
+    <output class="result" id="result" role="status"></output>
+    </section>
+    </main>
+</body>
+</html>
