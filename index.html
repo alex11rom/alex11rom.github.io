@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ltspice-llm - Run LTspice Simulations With Plain English</title>
+<meta name="description" content="ltspice-llm lets you run LTspice from Python and AI assistants: headless simulation, .meas results and waveform summaries as JSON, warnings for values LTspice silently misreads, spec checks, loop and .fra stability margins, KiCad trace parasitics, live monitor, schematic viewer, and SDK-checked OpenAI, Anthropic and Gemini tool schemas.">
+<meta name="keywords" content="ltspice, ltspice python, analog electronics, circuit simulation, spice, netlist, kicad, llm tools, tool calling, function calling, llm, eda, electronics, headless simulation, stability margins, micdot, fra, waveform json">
+<meta name="author" content="alex11rom">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f6feb">
+<link rel="canonical" href="https://github.com/alex11rom/ltspice-llm">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ltspice-llm - Run LTspice Simulations With Plain English">
+<meta property="og:description" content="Headless LTspice simulation, JSON results, stability margins and KiCad trace parasitics, wrapped in a friendly toolkit for Python and AI assistants on Windows.">
+<meta property="og:url" content="https://github.com/alex11rom/ltspice-llm">
+<meta property="og:site_name" content="ltspice-llm">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ltspice-llm - Run LTspice Simulations With Plain English">
+<meta name="twitter:description" content="Run LTspice from Python and AI assistants: JSON measurement results, waveform summaries, spec checks and loop stability margins on Windows.">
+<script type="application/ld+json">
+{
+  "name": "ltspice-llm",
+  "description": "Run LTspice from Python and LLMs: headless simulation, .meas results and waveform summaries as JSON, warnings for values LTspice silently misreads, spec checks, loop and .fra stability margins, KiCad trace parasitics, live monitor, schematic viewer, SDK-checked AI tool schemas.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "url": "https://github.com/alex11rom/ltspice-llm",
+  "offers": {"price": "0", "priceCurrency": "USD"}
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background:#f5f7fb;color:#1b2430;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.7;">
+
+<main style="max-width:880px;margin:0 auto;padding:32px 20px 64px 20px;">
+
+  <header style="text-align:center;padding:8px 0 24px 0;">
+    <h1 style="font-size:36px;line-height:1.25;margin:0 0 14px 0;color:#0d1b2a;letter-spacing:-0.5px;">⚡ ltspice-llm - Simulate Circuits With Plain English</h1>
+    <p style="font-size:19px;color:#41505f;margin:0 auto 26px auto;max-width:720px;">
+      Your friendly bridge between a circuit simulator and an AI assistant. No programming background needed — describe what you want to check, and get clear answers back.
+    </p>
+    <p style="margin:0 0 10px 0;">
+      <a href="https://github.com/alex11rom/ltspice-llm" style="display:inline-block;padding:16px 34px;border-radius:14px;background:linear-gradient(135deg,#7b2ff7,#1f6feb);color:#ffffff;text-decoration:none;font-size:18px;font-weight:700;box-shadow:0 8px 22px rgba(31,111,235,0.35);">⬇️ Get ltspice-llm</a>
+    </p>
+    <p style="font-size:14px;color:#6b7a8c;margin:6px 0 0 0;">Visit this link to download the application.</p>
+  </header>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 10px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:24px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">🎯 What This Application Does</h2>
+    <p style="margin:0 0 14px 0;">
+      ltspice-llm is a toolkit for people who design and check electronic circuits on Windows. Normally, running a simulation means clicking through menus, reading long text files and copying numbers by hand. This project removes that busywork.
+    </p>
+    <p style="margin:0 0 14px 0;">
+      It starts LTspice quietly in the background, runs your circuit, and hands back the results in a clean, structured form that both humans and AI assistants can read. Measurements come back as simple labelled values, waveforms come back as short summaries instead of giant tables, and any suspicious value that LTspice would quietly misread gets flagged before it wastes your afternoon.
+    </p>
+    <p style="margin:0 0 14px 0;">
+      Everything works with a single click-through setup and produces readable output you can paste into a report, a chat with an AI helper, or a slide deck.
+    </p>
+  </section>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 10px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:24px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">🧰 What You Get</h2>
+    <ul style="margin:0 0 16px 0;padding-left:22px;color:#33414f;">
+      <li style="margin-bottom:10px;"><strong>Quiet background simulation.</strong> Start a simulation run with no windows popping up and no manual clicking.</li>
+      <li style="margin-bottom:10px;"><strong>Readable measurement results.</strong> The standard <em>.meas</em> measurements are collected and returned as tidy, structured values you can read at a glance.</li>
+      <li style="margin-bottom:10px;"><strong>Waveform summaries.</strong> Instead of hundreds of thousands of numbers, you get a short written summary of what a signal actually did.</li>
+      <li style="margin-bottom:10px;"><strong>Silent-misread warnings.</strong> Certain values are accepted by LTspice but interpreted differently than expected. This tool warns you about them.</li>
+      <li style="margin-bottom:10px;"><strong>Spec checks.</strong> State the limits your circuit must meet and the tool tells you whether the results pass or fail.</li>
+      <li style="margin-bottom:10px;"><strong>Stability margins.</strong> Loop and .fra style stability checks reveal how much safety margin your feedback design really has.</li>
+      <li style="margin-bottom:10px;"><strong>KiCad trace parasitics.</strong> Pull in realistic resistance, inductance and capacitance from board traces so your simulation matches the physical board.</li>
+      <li style="margin-bottom:10px;"><strong>Live monitor.</strong> Watch a running simulation update as it progresses.</li>
+      <li style="margin-bottom:10px;"><strong>Schematic viewer.</strong> Look at the circuit drawing without opening the full editing tool.</li>
+      <li style="margin-bottom:10px;"><strong>Verified AI tool definitions.</strong> Ready-made tool schemas for OpenAI, Anthropic and Gemini, each checked against the providers' own software development kits so they work on the first try.</li>
+      <li style="margin-bottom:10px;"><strong>Presentation helpers.</strong> Skills that turn results into slides and animated images for sharing your findings.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 14px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:24px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">🚀 Getting Started</h2>
+    <p style="margin:0 0 14px 0;">
+      Getting up and running takes a few minutes and no technical experience.
+    </p>
+    <ol style="margin:0 0 16px 0;padding-left:22px;color:#33414f;">
+      <li style="margin-bottom:12px;"><strong>Open the download page.</strong> Visit the project page using the button above or the link in the next section.</li>
+      <li style="margin-bottom:12px;"><strong>Download the application.</strong> Follow the instructions shown on that page to obtain the files.</li>
+      <li style="margin-bottom:12px;"><strong>Keep LTspice updated.</strong> The project is built for LTspice versions 26.1.1 and 26.2.1 on Windows. Newer revisions of those versions work as well.</li>
+      <li style="margin-bottom:12px;"><strong>Place your circuit files somewhere easy to find.</strong> A folder on your Desktop or in Documents is perfect — for example a folder named after your project.</li>
+      <li style="margin-bottom:12px;"><strong>Connect your AI assistant if you want one.</strong> The project ships with ready-made definitions for OpenAI, Anthropic and Gemini, so the assistant can ask for simulations on your behalf.</li>
+      <li style="margin-bottom:12px;"><strong>Ask a question.</strong> Something like "check the output voltage at one milliamp of load" or "what is the stability margin of this feedback loop" is enough to get started.</li>
+    </ol>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <a href="https://github.com/alex11rom/ltspice-llm" style="display:inline-block;padding:14px 30px;border-radius:12px;background:#0d9488;color:#ffffff;text-decoration:none;font-size:17px;font-weight:700;box-shadow:0 6px 18px rgba(13,148,136,0.32);">📦 Download ltspice-llm</a>
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;font-size:14px;color:#6b7a8c;">Visit this link to download the application.</p>
+  </section>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 10px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:24px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">💻 What Your Computer Needs</h2>
+    <ul style="margin:0 0 16px 0;padding-left:22px;color:#33414f;">
+      <li style="margin-bottom:10px;">A Windows computer — Windows 10 or Windows 11 with updates installed.</li>
+      <li style="margin-bottom:10px;">LTspice 26.1.1 or 26.2.1 installed in its standard location.</li>
+      <li style="margin-bottom:10px;">Enough free disk space for your circuit files and the simulation output, which is usually small.</li>
+      <li style="margin-bottom:10px;">An internet connection only for the initial download and for AI assistant features.</li>
+      <li style="margin-bottom:10px;">No prior knowledge of programming, command lines or circuit text files required.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 10px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:24px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">🔍 Everyday Examples</h2>
+    <p style="margin:0 0 12px 0;">These are the kinds of tasks the toolkit handles for you:</p>
+    <ul style="margin:0 0 16px 0;padding-left:22px;color:#33414f;">
+      <li style="margin-bottom:10px;"><strong>Checking a power supply.</strong> Ask what the output voltage is under load and receive a single clear number instead of a spreadsheet of data points.</li>
+      <li style="margin-bottom:10px;"><strong>Confirming design limits.</strong> Tell the tool your acceptable range and get a plain pass or fail verdict for each measurement.</li>
+      <li style="margin-bottom:10px;"><strong>Reviewing amplifier stability.</strong> Get gain and phase margins reported as readable figures, explained in words.</li>
+      <li style="margin-bottom:10px;"><strong>Simulating on the real board.</strong> Board traces add resistance and capacitance that change behaviour; importing those values makes results realistic.</li>
+      <li style="margin-bottom:10px;"><strong>Spotting bad component values.</strong> If a value would be read differently than you intended, you are told before the simulation misleads you.</li>
+      <li style="margin-bottom:10px;"><strong>Sharing results.</strong> Generate slides or an animated image of the waveforms for colleagues who never open simulation software.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 10px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:24px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">🛠️ Common Questions</h2>
+    <p style="margin:0 0 12px 0;"><strong>Do I need to know how to code?</strong> No. You describe what you want in ordinary words, and the assistant translates it into a simulation request. The structured results come back in plain language.</p>
+    <p style="margin:0 0 12px 0;"><strong>Does this replace LTspice?</strong> Not at all. LTspice still performs the simulation. This toolkit starts it for you, gathers the results and explains them clearly.</p>
+    <p style="margin:0 0 12px 0;"><strong>Why does it warn me about certain numbers?</strong> Because some values are accepted without error but read in an unexpected way. The warning saves you from trusting a result that does not mean what it appears to mean.</p>
+    <p style="margin:0 0 12px 0;"><strong>Can I use any AI assistant?</strong> Definitions are included for OpenAI, Anthropic and Gemini, and each set is validated against the official tool schemas so it connects cleanly.</p>
+    <p style="margin:0 0 16px 0;"><strong>Will an older LTspice work?</strong> The supported versions are 26.1.1 and 26.2.1. Using the listed versions avoids surprises with result files and measurement output.</p>
+  </section>
+
+  <section style="background:#ffffff;border-radius:16px;padding:26px 26px 16px 26px;box-shadow:0 4px 18px rgba(15,30,50,0.07);margin-bottom:8px;">
+    <h2 style="font-size:24px;color:#0d1b2a;margin:0 0 12px 0;">🎉 Start Your First Simulation</h2>
+    <p style="margin:0 0 16px 0;">
+      Open the project page, download the application, and point it at a circuit you already have. Within a few minutes you will see measurements and waveform summaries that you can read, compare against your design limits, and share with anyone.
+    </p>
+    <p style="margin:0 0 10px 0;text-align:center;">
+      <a href="https://github.com/alex11rom/ltspice-llm" style="display:inline-block;padding:16px 34px;border-radius:14px;background:linear-gradient(135deg,#e8590c,#d6336c);color:#ffffff;text-decoration:none;font-size:18px;font-weight:700;box-shadow:0 8px 22px rgba(214,51,108,0.32);">🔗 Visit the ltspice-llm Page</a>
+    </p>
+    <p style="margin:0 0 6px 0;text-align:center;font-size:14px;color:#6b7a8c;">Visit this link to download the application.</p>
+  </section>
+
+</main>
+
+</body>
+</html>
